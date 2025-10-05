@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Apartamentos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      :root { --cor-primaria: #6c63ff; }
+      body { background-color:#f5f6fa; font-family: Inter, sans-serif; }
+      footer { background:#fff; border-top:1px solid #ddd; margin-top:3rem; padding:2rem 0; }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><strong>Apartamentos</strong>Premium</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="Inicio.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link active" href="Apartamentos.html">Apartamentos</a></li>
+            <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- LISTA DE APARTAMENTOS -->
+    <div class="container my-5">
+      <h1 class="text-center mb-4">Nossos Apartamentos</h1>
+      <div class="row">
+        <!-- CARD DE APARTAMENTO (exemplo) -->
+        <div class="col-md-4">
+          <div class="card shadow-sm mb-4">
+            <img src="assets/apart1.png" class="card-img-top" alt="Apartamento 1">
+            <div class="card-body">
+              <h5 class="card-title">Apartamento Luxo</h5>
+              <p class="card-text">3 quartos • 2 suítes • 120m²</p>
+              <p class="fw-bold">R$ 850.000</p>
+              <a href="contato.html" class="btn btn-primary" style="background-color: var(--cor-primaria); border:none;">Quero saber mais</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Você pode duplicar os cards abaixo para mais apartamentos -->
+        <div class="col-md-4">
+          <div class="card shadow-sm mb-4">
+            <img src="assets/apart2.png" class="card-img-top" alt="Apartamento 2">
+            <div class="card-body">
+              <h5 class="card-title">Apartamento Moderno</h5>
+              <p class="card-text">2 quartos • 1 suíte • 90m²</p>
+              <p class="fw-bold">R$ 650.000</p>
+              <a href="contato.html" class="btn btn-primary" style="background-color: var(--cor-primaria); border:none;">Quero saber mais</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <div class="container text-center">
+        <small class="text-muted">© 2025 Apartamentos Premium</small>
+      </div>
+    </footer>
+  </body>
+</html>

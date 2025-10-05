@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Apartamentos Premium</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+      /* Paleta de cores suaves */
+      :root {
+        --cor-primaria: #6c63ff; /* Roxo suave */
+        --cor-secundaria: #f5f6fa; /* Cinza claro */
+        --cor-texto: #333;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: var(--cor-secundaria);
+        color: var(--cor-texto);
+      }
+      .navbar-brand strong { color: var(--cor-primaria); }
+      footer {
+        padding: 2rem 0;
+        border-top: 1px solid #ddd;
+        margin-top: 3rem;
+        background: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- NAVBAR (Menu fixo no topo) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><strong>Apartamentos</strong>Premium</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="Inicio.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="Aparmentos.html">Apartamentos</a></li>
+            <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre</a></li>
+            <li class="nav-item"><a class="nav-link" href="contato.html">Contato</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- SEÇÃO HERO (Destaque da home) -->
+    <div class="container text-center my-5">
+      <h1 class="fw-bold">Encontre o apartamento dos seus sonhos</h1>
+      <p class="lead">Modernos, aconchegantes e localizados nas melhores regiões da cidade.</p>
+      <a href="apartamentos.html" class="btn btn-primary" style="background-color: var(--cor-primaria); border:none;">Ver apartamentos</a>
+    </div>
+
+    <!-- SEÇÃO DESTAQUES -->
+    <div class="container my-5">
+      <div class="row text-center">
+        <div class="col-md-4">
+          <h3>🏢 Conforto</h3>
+          <p>Apartamentos planejados para seu bem-estar.</p>
+        </div>
+        <div class="col-md-4">
+          <h3>🌳 Localização</h3>
+          <p>Perto de áreas verdes, comércios e transporte público.</p>
+        </div>
+        <div class="col-md-4">
+          <h3>💎 Exclusividade</h3>
+          <p>Projetos modernos e com acabamento de alto padrão.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+      <div class="container text-center">
+        <small class="text-muted">© 2025 Apartamentos Premium — Todos os direitos reservados</small>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
